@@ -1,0 +1,5 @@
+_workspace/obj/*
+_workspace/bin/*
+
+_workspace/wishlist.api/obj/*
+_workspace/wishlist.api/bin/*
